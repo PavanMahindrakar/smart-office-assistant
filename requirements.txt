@@ -1,0 +1,11 @@
+langchain
+langchain-community
+psycopg2-binary
+sqlalchemy
+chromadb
+sentence-transformers
+streamlit
+ollama
+transformers
+faiss-cpu
+# EOF

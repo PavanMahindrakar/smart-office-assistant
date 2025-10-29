@@ -1,0 +1,4 @@
+All travel reimbursements must be claimed within 15 days.
+Receipts are mandatory for all expense claims.
+Budget approvals are required for purchases above ₹50,000.
+Payment cycles are net 30 after invoice submission.

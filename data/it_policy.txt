@@ -1,0 +1,4 @@
+Passwords must be changed every 90 days.
+Do not share confidential data via personal emails.
+System updates are performed every Friday.
+Use company VPN when accessing internal resources remotely.
